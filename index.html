@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Live Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="dashboard">
+    <header class="header">
+      <h1>Weather Dashboard</h1>
+      <p class="subtitle">Search any city for current conditions and a 5-day forecast.</p>
+    </header>
+
+    <form id="weather-form" class="search-form" novalidate>
+      <label for="city" class="visually-hidden">City name</label>
+      <input
+        id="city"
+        type="text"
+        placeholder="Enter a city (e.g., Pune, Tokyo, London)"
+        autocomplete="off"
+      >
+      <button type="submit" id="search-btn" class="btn">Search</button>
+    </form>
+
+    <p id="status" class="status" role="status" aria-live="polite">
+      Search for a city to view live weather.
+    </p>
+
+    <section id="current-weather" class="current-card" aria-label="Current weather" hidden></section>
+
+    <section aria-label="5-day forecast">
+      <h2 id="forecast-heading" class="section-heading" hidden>5-Day Forecast</h2>
+      <div id="forecast-grid" class="forecast-grid" hidden></div>
+    </section>
+  </main>
+</body>
+</html>
